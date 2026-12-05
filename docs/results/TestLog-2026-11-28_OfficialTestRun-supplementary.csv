@@ -1,0 +1,49 @@
+﻿Test #,Time to First Response Milliseconds,Page Load Milliseconds,Time to Answer Milliseconds,Source URL,Citations,Failure Type,Response Source
+1,7015,,,,Applying_Combinatorial_Testing_in_Industrial_Settings · p.1,,
+2,1822,,,,improving mc&dc and fault detection strength using combinatorial testing · p.1,,
+3,1693,,,,Applying_Combinatorial_Testing_in_Industrial_Settings · p.2,,
+4,1989,,,,How does combinatorial testing perform in the real world · p.30,,
+5,739,,,,Applying_Combinatorial_Testing_in_Industrial_Settings · p.2,,
+6,2033,,,,How does combinatorial testing perform in the real world · p.1,,
+7,643,,,,How does combinatorial testing perform in the real world · p.1,,
+8,1833,,,,improving mc&dc and fault detection strength using combinatorial testing · p.1,,
+9,530,,,,Applying_Combinatorial_Testing_in_Industrial_Settings · p.2,,
+10,3970,,,,How does combinatorial testing perform in the real world · p.1,,
+11,510,,,,How does combinatorial testing perform in the real world · p.30,,
+12,8042,,,,How does combinatorial testing perform in the real world · p.5,,
+13,1823,,,,,,
+14,1853,,,,,,
+15,1525,,,,,,
+16,1354,,,,,,
+17,1374,,,,,,
+18,2335,,,,,,
+19,1355,,,,,,
+20,1111,,,,,,
+21,1378,,,,,,
+22,1641,,,,,,
+23,1459,,,,,,
+24,2885,,,,,,
+25,35,763,29649,https://csrc.nist.gov/pubs/book-section/2012/06/combinatorial-testing/final,,,
+26,32,578,16814,https://www.nist.gov/programs-projects/combinatorial-testing,,,
+27,36,679,64220,https://nhimg.org/glossary/control-interaction-failure/,,,
+28,47,612,43919,https://cs.stackexchange.com/questions/13663/what-is-the-difference-between-exhaustive-search-combinatorial-search,,,
+29,35,523,56564,https://www.nist.gov/publications/efficient-algorithm-constraint-handling-combinatorial-test-generation,,,
+30,38,544,,,,,
+31,38,620,57345,https://csrc.nist.gov/projects/automated-combinatorial-testing-for-software,,,
+32,37,829,88799,https://csrc.nist.gov/pubs/conference/2017/07/25/combinatorial-and-mcdc-coverage-levels-of-random-t/final,,,
+33,41,591,96601,https://www.inflectra.com/Ideas/Topic/What-is-Pairwise-Testing.aspx,,,
+34,40,1087,,,,,
+35,47,936,21558,https://en.wikipedia.org/wiki/Mutation_testing,,,
+36,38,550,54146,https://curiousmindsexplorelearngrow.quora.com/The-Global-Broadband-Speed-Test-Understanding-Trends-and-Future-Insights-Introduction-In-today-s-hyper-connected-wo,,,
+37,,,,,,,EMAIL
+38,,,,,,,EMAIL
+39,,,,,,,EMAIL
+40,,,,,,,EMAIL
+41,,,,,,,EMAIL
+42,,,,,,,EMAIL
+43,,,,,,,EMAIL
+44,,,,,,,EMAIL
+45,,,,,,,EMAIL
+46,,,,,,,EMAIL
+47,,,,,,,EMAIL
+48,,,,,,,EMAIL
