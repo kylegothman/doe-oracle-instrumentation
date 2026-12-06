@@ -304,5 +304,3 @@ venv\Scripts\activate         # Windows
 - [ ] Backend running on port 5000
 - [ ] Frontend running on port 5173
 - [ ] Harness running and reaching the Oracle (optional)
-
-<img width="432" height="640" alt="image" src="https://github.com/user-attachments/assets/45247c11-928b-4843-8016-679d1fecea58" />
