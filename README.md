@@ -12,7 +12,7 @@ This repository holds two things:
 1. **The DOE Oracle LLM** (repository root), the system being measured. It is a research assistant built with **Retrieval-Augmented Generation (RAG)** that answers questions about combinatorial testing using Dr. Wong’s published research papers. It is the sponsor's code (The Fellows Consulting Group) and is kept as received.
 2. **The DOE Oracle Test Harness** (`harness/`), the capstone project. It is an Electron desktop app that asks the DOE Oracle, Microsoft Copilot, and Google Search the same questions, times each answer, and exports the results.
 
-A scoring pipeline (`scoring/`) then grades the exported answers against Dr. Wong's answers, and the course deliverables are in `docs/`.
+A scoring pipeline (`scoring/`) then grades the exported answers against Dr. Wong's answers, and the course deliverables are in [`docs/`](docs/README.md).
 
 The DOE Oracle includes:
 
@@ -153,6 +153,8 @@ Backend runs at:
 ```
 http://127.0.0.1:5000
 ```
+
+**macOS:** port 5000 is often taken by AirPlay Receiver. Turn it off in System Settings > General > AirDrop & Handoff > AirPlay Receiver, or start the backend on another port (`flask --app doe run --port 5001`) and set `VITE_API_URL=http://127.0.0.1:5001` in `doe-frontend/.env` so the frontend can find it.
 
 ---
 
